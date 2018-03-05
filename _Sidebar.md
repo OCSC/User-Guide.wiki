@@ -5,4 +5,6 @@
   - Web Optimisation
  
 ### Web Front Deployment - System Administration
-  - 
+  - Page Layouts
+  - Themes Application
+  - Control Panel
